@@ -1,0 +1,73 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+.mvn/wrapper/maven-wrapper.properties.bak
+HELP.md
+dependency-reduced-pom.xml
+
+# Node / Vite / React
+node_modules/
+dist/
+.vite/
+.parcel-cache/
+*.tsbuildinfo
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+*.local
+*.pem
+*.key
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+*.lcov
+lcov.info
+jacoco.exec
+.nyc_output/
+
+# Playwright
+playwright-report/
+test-results/
+.playwright/
+playwright/.cache/
+
+# Build outputs
+build/
+out/
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Claude Code local-only artifacts
+.claude/settings.local.json
+
+# Personal scratch notes — kept locally, not committed
+/questions

@@ -1,0 +1,15 @@
+{
+  "name": "helpdesk-pro-substrate",
+  "version": "0.1.0",
+  "description": "Project-specific Claude Code substrate (agents, skills, commands, hooks) for the HelpDesk Pro AI-Native Engineer Capstone (BC-AINE-007).",
+  "author": {
+    "name": "Kodam Akhiranandha",
+    "email": "kakhiranandha@virtusa.com"
+  },
+  "components": {
+    "agents": ".claude/agents",
+    "skills": ".claude/skills",
+    "commands": ".claude/commands",
+    "hooks": ".claude/hooks"
+  }
+}
